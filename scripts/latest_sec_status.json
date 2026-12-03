@@ -1,5 +1,5 @@
 {
-  "lastUpdatedUtc": "2026-12-02T17:15:58.962404+00:00",
+  "lastUpdatedUtc": "2026-12-03T21:21:33.989339+00:00",
   "pipelineStatus": "SUCCESS_100_PERCENT",
   "sectionsAutomated": [
     "01. Macro Inflow Sectors (Real-time Flow)",
@@ -7,7 +7,7 @@
     "03. Policy & Industry Impact Feed (SEC 8-K/6-K + AI)",
     "04. Recent Trending Explainer (30-Day Retention)"
   ],
-  "totalFilingsVerified": 2,
+  "totalFilingsVerified": 3,
   "filings": [
     {
       "key": "NVDA",
@@ -15,6 +15,13 @@
       "form": "8-K",
       "date": "2026-11-23",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+    },
+    {
+      "key": "DIS",
+      "name": "Walt Disney Co",
+      "form": "8-K",
+      "date": "2026-12-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000073/dis-20261203.htm"
     },
     {
       "key": "TSM",
