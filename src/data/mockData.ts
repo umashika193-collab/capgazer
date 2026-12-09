@@ -10,10 +10,10 @@ export const currentInflowSectorsData: CurrentInflowSector[] = [
     name: "AIデータセンター ＆ 電力・送電インフラ",
     nameEn: "AI Compute & Power Grid Infrastructure",
     inflowAmount: "$224 億 / 四半期",
-    inflowAmountEn: "$223.6B / Quarter",
-    inflowGrowth: "+38% YoY",
-    inflowGrowthEn: "+38% YoY",
-    growthNum: 38,
+    inflowAmountEn: "$224.0B / Quarter",
+    inflowGrowth: "+39% YoY",
+    inflowGrowthEn: "+39% YoY",
+    growthNum: 39,
     shareRatio: 31,
     description: "生成AIの急激な普及に伴い「電力不足」が最大のボトルネック化。半導体に加え、原子力発電所・送電網・天然ガス火力・冷却システムへ巨額マネーが集中。",
     descriptionEn: "Power shortage has emerged as the critical bottleneck for Generative AI. Capital is intensely concentrating into nuclear power plants, electrical grids, natural gas, and liquid cooling systems alongside GPUs.",
@@ -75,12 +75,12 @@ export const currentInflowSectorsData: CurrentInflowSector[] = [
     rank: 2,
     name: "防衛テック ＆ サイバーセキュリティ・自律システム",
     nameEn: "Defense Tech, Cyber Security & Autonomous Systems",
-    inflowAmount: "$145 億 / 四半期",
-    inflowAmountEn: "$144.8B / Quarter",
-    inflowGrowth: "+32% YoY",
-    inflowGrowthEn: "+32% YoY",
-    growthNum: 32,
-    shareRatio: 20,
+    inflowAmount: "$149 億 / 四半期",
+    inflowAmountEn: "$148.7B / Quarter",
+    inflowGrowth: "+34% YoY",
+    inflowGrowthEn: "+34% YoY",
+    growthNum: 34,
+    shareRatio: 21,
     description: "ウクライナ・中東・台湾海峡の地政学リスクにより、欧米各国の国防予算がGDP比2〜3%超へ大幅拡大。軍事AI、ドローン、サイバー防衛企業へ資金が殺到。",
     descriptionEn: "Geopolitical flashpoints in Eastern Europe, the Middle East, and the Taiwan Strait driving Western defense budgets above 2-3% of GDP. Surging capital flows into defense AI, autonomous drones, and cybersecurity.",
     drivingForce: "従来「ESGの観点で敬遠されていた軍事・防衛セクター」を欧州ファンドや年金基金が「主権防衛の必須資産」としてポートフォリオへ再組み入れ。",
@@ -136,7 +136,7 @@ export const currentInflowSectorsData: CurrentInflowSector[] = [
     name: "GLP-1肥満・代謝薬 ＆ 次世代ヘルスケア",
     nameEn: "GLP-1 Obesity, Metabolic & Next-Gen Healthcare",
     inflowAmount: "$133 億 / 四半期",
-    inflowAmountEn: "$133.1B / Quarter",
+    inflowAmountEn: "$133.3B / Quarter",
     inflowGrowth: "+57% YoY",
     inflowGrowthEn: "+57% YoY",
     growthNum: 57,
@@ -185,8 +185,60 @@ export const currentInflowSectorsData: CurrentInflowSector[] = [
     ]
   },
   {
-    id: "semiconductors_advanced",
+    id: "private_credit",
     rank: 4,
+    name: "プライベートクレジット ＆ オルタナティブ金融",
+    nameEn: "Private Credit & Alternative Direct Lending",
+    inflowAmount: "$106 億 / 四半期",
+    inflowAmountEn: "$106.2B / Quarter",
+    inflowGrowth: "+32% YoY",
+    inflowGrowthEn: "+32% YoY",
+    growthNum: 32,
+    shareRatio: 15,
+    description: "銀行の融資規制強化（バーゼル3最終化）を受け、企業向け直接融資（プライベートデット）を手掛けるメガオルタナティブ資産運用会社へ年金マネーが流入。",
+    descriptionEn: "Post-Basel III banking capital constraints shifting corporate debt origination to non-bank mega alternative managers. Public pensions allocating heavily to direct lending funds.",
+    drivingForce: "高金利環境下での安定した年利回り（8〜12%の変動金利リターン）と、公開市場の価格変動リスクを回避できる資産クラスとしての人気。",
+    drivingForceEn: "Attractive floating-rate yields (8-12%) in elevated interest rate environments with minimal mark-to-market public volatility.",
+    topTargetStocks: [
+      {
+        ticker: "BX",
+        name: "Blackstone (オルタナティブ最大手)",
+        nameEn: "Blackstone Inc. (Alternative Leader)",
+        weight: "18.2%"
+      },
+      {
+        ticker: "APO",
+        name: "Apollo Global Management",
+        nameEn: "Apollo Global Management Inc.",
+        weight: "16.5%"
+      },
+      {
+        ticker: "KKR",
+        name: "KKR & Co. (プライベートエクイティ)",
+        nameEn: "KKR & Co. Inc. (Private Equity/Credit)",
+        weight: "14.0%"
+      },
+      {
+        ticker: "ARES",
+        name: "Ares Management (クレジット特化)",
+        nameEn: "Ares Management Corp (Direct Lending)",
+        weight: "12.8%"
+      }
+    ],
+    dominantBuyers: [
+      "公的年金基金各社 (CalPERS, 日本年金等)",
+      "大学財団基金",
+      "中東政府系ファンド"
+    ],
+    dominantBuyersEn: [
+      "Public Pension Systems (CalPERS, GPIF)",
+      "University Endowments",
+      "Sovereign Wealth Funds (MENA)"
+    ]
+  },
+  {
+    id: "semiconductors_advanced",
+    rank: 5,
     name: "先端半導体製造 ＆ AIハードウェアサプライチェーン",
     nameEn: "Advanced Semiconductor Foundry & AI Hardware",
     inflowAmount: "$105 億 / 四半期",
@@ -242,58 +294,6 @@ export const currentInflowSectorsData: CurrentInflowSector[] = [
       "Capital Group",
       "Vanguard Group",
       "GIC Private Limited"
-    ]
-  },
-  {
-    id: "private_credit",
-    rank: 5,
-    name: "プライベートクレジット ＆ オルタナティブ金融",
-    nameEn: "Private Credit & Alternative Direct Lending",
-    inflowAmount: "$105 億 / 四半期",
-    inflowAmountEn: "$105.0B / Quarter",
-    inflowGrowth: "+31% YoY",
-    inflowGrowthEn: "+31% YoY",
-    growthNum: 31,
-    shareRatio: 15,
-    description: "銀行の融資規制強化（バーゼル3最終化）を受け、企業向け直接融資（プライベートデット）を手掛けるメガオルタナティブ資産運用会社へ年金マネーが流入。",
-    descriptionEn: "Post-Basel III banking capital constraints shifting corporate debt origination to non-bank mega alternative managers. Public pensions allocating heavily to direct lending funds.",
-    drivingForce: "高金利環境下での安定した年利回り（8〜12%の変動金利リターン）と、公開市場の価格変動リスクを回避できる資産クラスとしての人気。",
-    drivingForceEn: "Attractive floating-rate yields (8-12%) in elevated interest rate environments with minimal mark-to-market public volatility.",
-    topTargetStocks: [
-      {
-        ticker: "BX",
-        name: "Blackstone (オルタナティブ最大手)",
-        nameEn: "Blackstone Inc. (Alternative Leader)",
-        weight: "18.2%"
-      },
-      {
-        ticker: "APO",
-        name: "Apollo Global Management",
-        nameEn: "Apollo Global Management Inc.",
-        weight: "16.5%"
-      },
-      {
-        ticker: "KKR",
-        name: "KKR & Co. (プライベートエクイティ)",
-        nameEn: "KKR & Co. Inc. (Private Equity/Credit)",
-        weight: "14.0%"
-      },
-      {
-        ticker: "ARES",
-        name: "Ares Management (クレジット特化)",
-        nameEn: "Ares Management Corp (Direct Lending)",
-        weight: "12.8%"
-      }
-    ],
-    dominantBuyers: [
-      "公的年金基金各社 (CalPERS, 日本年金等)",
-      "大学財団基金",
-      "中東政府系ファンド"
-    ],
-    dominantBuyersEn: [
-      "Public Pension Systems (CalPERS, GPIF)",
-      "University Endowments",
-      "Sovereign Wealth Funds (MENA)"
     ]
   }
 ];
