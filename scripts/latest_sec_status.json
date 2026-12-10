@@ -1,5 +1,5 @@
 {
-  "lastUpdatedUtc": "2026-12-09T06:28:57.378535+00:00",
+  "lastUpdatedUtc": "2026-12-10T10:11:15.938569+00:00",
   "pipelineStatus": "SUCCESS_100_PERCENT",
   "sectionsAutomated": [
     "01. Macro Inflow Sectors (Real-time Flow)",
@@ -7,8 +7,22 @@
     "03. Policy & Industry Impact Feed (SEC 8-K/6-K + AI)",
     "04. Recent Trending Explainer (30-Day Retention)"
   ],
-  "totalFilingsVerified": 2,
+  "totalFilingsVerified": 4,
   "filings": [
+    {
+      "key": "NVDA",
+      "name": "Nvidia Corp",
+      "form": "8-K",
+      "date": "2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+    },
+    {
+      "key": "MSFT",
+      "name": "Microsoft Corp",
+      "form": "8-K",
+      "date": "2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm"
+    },
     {
       "key": "DIS",
       "name": "Walt Disney Co",
@@ -17,11 +31,11 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000073/dis-20261203.htm"
     },
     {
-      "key": "TSM",
-      "name": "TSMC (ADR)",
-      "form": "6-K",
-      "date": "2026-11-25",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/tsm-dividendadjustmentx202.htm"
+      "key": "CEG",
+      "name": "Constellation Energy",
+      "form": "8-K",
+      "date": "2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm"
     }
   ]
 }
