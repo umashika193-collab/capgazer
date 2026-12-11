@@ -1,5 +1,5 @@
 {
-  "lastUpdatedUtc": "2026-12-10T10:11:15.938569+00:00",
+  "lastUpdatedUtc": "2026-12-11T11:24:34.719367+00:00",
   "pipelineStatus": "SUCCESS_100_PERCENT",
   "sectionsAutomated": [
     "01. Macro Inflow Sectors (Real-time Flow)",
@@ -9,13 +9,6 @@
   ],
   "totalFilingsVerified": 4,
   "filings": [
-    {
-      "key": "NVDA",
-      "name": "Nvidia Corp",
-      "form": "8-K",
-      "date": "2026-12-09",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
-    },
     {
       "key": "MSFT",
       "name": "Microsoft Corp",
@@ -36,6 +29,13 @@
       "form": "8-K",
       "date": "2026-12-09",
       "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm"
+    },
+    {
+      "key": "TSM",
+      "name": "TSMC (ADR)",
+      "form": "6-K",
+      "date": "2026-12-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm"
     }
   ]
 }
