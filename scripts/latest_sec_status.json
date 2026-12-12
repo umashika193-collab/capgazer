@@ -1,5 +1,5 @@
 {
-  "lastUpdatedUtc": "2026-12-11T11:24:34.719367+00:00",
+  "lastUpdatedUtc": "2026-12-12T11:43:25.195964+00:00",
   "pipelineStatus": "SUCCESS_100_PERCENT",
   "sectionsAutomated": [
     "01. Macro Inflow Sectors (Real-time Flow)",
@@ -7,15 +7,8 @@
     "03. Policy & Industry Impact Feed (SEC 8-K/6-K + AI)",
     "04. Recent Trending Explainer (30-Day Retention)"
   ],
-  "totalFilingsVerified": 4,
+  "totalFilingsVerified": 3,
   "filings": [
-    {
-      "key": "MSFT",
-      "name": "Microsoft Corp",
-      "form": "8-K",
-      "date": "2026-12-09",
-      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm"
-    },
     {
       "key": "DIS",
       "name": "Walt Disney Co",
